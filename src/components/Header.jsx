@@ -8,7 +8,7 @@ const Header = () => {
         {" | "}
         <Link href="/about">About</Link>
         {" | "}
-        <Link href="/students">students</Link>
+        <Link href="/students">Students</Link>
       </nav>
 
       <hr />
